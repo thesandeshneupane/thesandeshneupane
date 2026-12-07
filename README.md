@@ -7,15 +7,17 @@
 
 <p align="left"> <a href="https://thesandeshneupane.com/" target="blank"><img src="https://img.shields.io/twitter/follow/thesandeshn?logo=twitter&style=for-the-badge" alt="thesandeshn" /></a> </p>
 
-- 🔭 I’m currently working on **semester projects and other self made projects**
+- I’m currently working on **semester projects and other self made projects**
 
-- 🌱 I’m currently learning **C, C++, Python, JavaScript, HTML, CSS and more**
+- I’m currently learning **C, C++, Python, JavaScript, HTML, CSS and more**
 
-- 🤝 I’m looking for help with **Cyber Security**
+- I’m looking for help with **Cyber Security**
 
-- 📝 I regularly write articles on [https://thesandeshneupane.com/](https://thesandeshneupane.com/)
+- I regularly write articles on [https://thesandeshneupane.com/](https://thesandeshneupane.com/)
 
-- 📫 How to reach me **sandesh@thesandeshneupane.com or theneupanesandesh@gmail.com**
+- View my gaming site on [https://mim.thesandeshneupane.com/](https://mim.thesandeshneupane.com/) 
+
+- How to reach me **sandesh@thesandeshneupane.com or theneupanesandesh@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
